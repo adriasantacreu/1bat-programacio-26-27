@@ -184,9 +184,9 @@ Fa el mateix que `=$L2>$S2`, però sense necessitar la columna `S`.
 | Símptoma | Causa probable |
 |---|---|
 | Es pinta tot | la fórmula torna un número i no TRUE/FALSE (`=MINIFS(...)` sol) |
-| Es pinta tot o res | la fórmula està escrita per a la fila 1 però l'interval comença a la 2 (o al revés) |
+| Surt una fila més avall o més amunt | la fórmula està escrita per a la fila 1 però l'interval comença a la 2 (o al revés) |
 | Surt desplaçat | falta el `$` davant de la columna |
-| Només funciona a la primera fila | hi ha `$` davant del número de fila (`$N$2`) |
+| Es pinta tot o res | hi ha `$` davant del número de fila (`$N$2`): totes les files miren la mateixa cel·la |
 | No surt res | text mal escrit: `"Seguidor de línea"` no és `"Seguidor de línia"`. Millor `$G2` que escriure el text |
 | Error en desar la regla | referència a una altra pestanya sense `INDIRECT` |
 
